@@ -1,0 +1,85 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:yellow;
+  color:#333;
+}
+
+header{
+  background:#ff4d00;
+  color:white;
+  padding:35px 20px;
+  text-align:center;
+}
+
+header h1{
+  font-size:2rem;
+}
+
+.btn{
+  background:#25D366;
+  color:white;
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  text-decoration:none;
+  display:inline-block;
+  margin-top:10px;
+  font-weight:bold;
+}
+
+section{
+  padding:30px 20px;
+  max-width:700px;
+  margin:auto;
+}
+
+.menu-item{
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px dashed #ddd;
+  padding:12px 0;
+  font-size:1.1rem;
+}
+
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:30px;
+}
+.contact-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.contact-wrapper .contact-popup {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background: #2e8b57;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  width: 220px;
+  z-index: 999;
+}
+
+.contact-wrapper:hover .contact-popup {
+  display: block;
+}
+
+@media(max-width:600px){
+  header h1{font-size:1.5rem}
+  .menu-item{font-size:1rem}
+}
+/* Removed stray <style> tags that caused a CSS syntax error. */
+body { background:rgba(250, 206, 213, 0.945) !important; color: red; }
+h1 { color:gold; }
